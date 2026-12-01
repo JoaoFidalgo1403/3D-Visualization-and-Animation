@@ -1,4 +1,4 @@
-# Drone Delivery – 3D Visualization and Animation
+# Mars Spaceship – 3D Visualization and Animation
 
 Real-time 3D drone game built in C/C++ with OpenGL for the **Three-Dimensional Visualization and Animation (AVT)** course at Instituto Superior Técnico (2025/2026).
 
